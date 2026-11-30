@@ -1,0 +1,2 @@
+resource_type,owner_id,source,collection,id,external_id,concept_class,datatype,map_from_concept_url[set],map_to_concept_url[set],map_type[set]
+Concept,PIH,PIH,,21883,,Test,Coded,/orgs/PIH/sources/PIH/concepts/21915/,/orgs/PIH/sources/PIH/concepts/21883/,CONCEPT-SET

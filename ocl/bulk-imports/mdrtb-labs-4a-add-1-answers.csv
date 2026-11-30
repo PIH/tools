@@ -1,0 +1,2 @@
+resource_type,owner_id,source,collection,id,external_id,concept_class,datatype,map_from_concept_url[ansS],map_to_concept_url[ansS],map_type[ansS],map_from_concept_url[ansR],map_to_concept_url[ansR],map_type[ansR],map_to_concept_url[ansI],map_from_concept_url[ansI],map_type[ansI]
+Concept,PIH,PIH,,21883,,Test,Coded,/orgs/PIH/sources/PIH/concepts/21883/,/orgs/PIH/sources/PIH/concepts/21877/,Q-AND-A,/orgs/PIH/sources/PIH/concepts/21883/,/orgs/PIH/sources/PIH/concepts/21878/,Q-AND-A,/orgs/PIH/sources/PIH/concepts/21879/,/orgs/PIH/sources/PIH/concepts/21883/,Q-AND-A
